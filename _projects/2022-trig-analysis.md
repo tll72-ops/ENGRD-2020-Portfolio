@@ -14,7 +14,7 @@ imagealt: Waddell "A" Truss
 > filler, here to show what a finished page looks like.
 
 As part of a class project, I designed a potential truss bridge that satisfies the following requirements:
-![Shaded rendering of earlier version]({{ "/assets/images/2020-portfolio-fig5.png" | relative_url }}){: .inline-image-r style="width: 200px"}
+![Shaded rendering of earlier version]({{ "/assets/images/2020-portfolio-fig5.png" | relative_url }}){: .inline-image-r style="width: 1000px"}
 Taking inspiration from the Waddell "A" truss bridge, I took the model and expanded the horizontal dimensions to fit the span of the bridge of 12 meters. Then I proceeded to draw a free body diagram of the design; note that the 30 kN of force is spread out equally across the bridge, thus the amount of force on each joint can be found. Reaction forces are the other external forces present:
 image: /assets/images/2020-portfolio-fig1.png
 imagealt: Free Body Diagram of Design
