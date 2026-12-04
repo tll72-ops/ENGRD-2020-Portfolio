@@ -1,10 +1,10 @@
 ---
 layout: project
 title: Ithaca Bridge Truss Design
-description: Class project with design graphs & calculations
+description: Helping people over water
 technologies:
-  - MATLAB
-  - Python
+  - Google
+  - OneNote
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/function-graph.png
 imagealt: Waddell "A" Truss
