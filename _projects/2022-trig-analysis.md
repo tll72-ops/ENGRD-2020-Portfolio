@@ -1,13 +1,13 @@
 ---
 layout: project
-title: Analysis of Functions
-description: Class project with Graphs
+title: Ithaca Bridge Truss Design
+description: Class project with design graphs & calculations
 technologies:
   - MATLAB
   - Python
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/function-graph.png
-imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
+imagealt: Waddell "A" Truss
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is

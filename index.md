@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I study Materials Science & Engineering at Cornell University. I enjoy working on material fabrication projects. Looking for ways to broaden scope of experience through research. 
