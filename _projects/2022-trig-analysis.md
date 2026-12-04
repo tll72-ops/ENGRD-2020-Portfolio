@@ -14,7 +14,7 @@ imagealt: Waddell "A" Truss
 > filler, here to show what a finished page looks like.
 
 As part of a class project, I designed a potential truss bridge that satisfies the following requirements:
-![Alt text describing the image](/assets/images/2020-portfolio-fig5.png)
+![Alt text describing the image](assets/images/2020-portfolio-fig5.png)
 imagealt: Bridge Requirements
 Taking inspiration from the Waddell "A" truss bridge, I took the model and expanded the horizontal dimensions to fit the span of the bridge of 12 meters. Then I proceeded to draw a free body diagram of the design; note that the 30 kN of force is spread out equally across the bridge, thus the amount of force on each joint can be found. Reaction forces are the other external forces present:
 image: /assets/images/2020-portfolio-fig1.png
@@ -28,7 +28,8 @@ imagealt: Unit-load Method Equation
 n is the unit internal force created in a member due to a 1-unit force downwards on a specific joint. N is the original internal force (which we found from the FBD).
 We can calculate the different n's by exerting a 1 kN downward force on point G and use the method of joints again. The free body diagram looks like this:
 image: /assets/images/2020-portfolio-fig3.png
-imagealt: Method of Joins Calculations
+imagealt: Unit-load Method Free Body Diagram
+I then found the internal forces in each member, then solved the equation for deflection in terms of E (Young's Modulus) and A (cross-sectional area).
 
 
 image: /assets/images/2020-portfolio-fig4.png
